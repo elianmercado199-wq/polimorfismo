@@ -4,11 +4,11 @@ class Vehiculo:
 
 class Coche(Vehiculo):
     def mover(self):
-        return "está conduciendo por la carretera a alta velocidad."
+        return "está manejando muy rapido por la carretera"
 
 class Bicicleta(Vehiculo):
     def mover(self):
-        return "está siendo pedaleada por la ciclovía de forma ecológica."
+        return "está siendo bicibandido"
 
 def main():
     vehiculos = [
